@@ -70,12 +70,12 @@
         "Edge",
         "Firefox"
       ],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "image": "./images/focusbloom.jpg",
       "downloadUrl": "https://amy22707.github.io/amy-studio/focusbloom/#install",
       "playUrl": "",
       "sourceUrl": "https://github.com/Amy22707/FocusBloom",
-      "releaseUrl": "https://github.com/Amy22707/FocusBloom/releases/tag/v1.0.1",
+      "releaseUrl": "https://github.com/Amy22707/FocusBloom/releases/tag/v1.0.2",
       "highlights": [
         "Custom app restrictions",
         "Daily, weekly, and monthly lists",
